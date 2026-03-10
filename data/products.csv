@@ -1,0 +1,21 @@
+product_id,product_name,category,subcategory,price,stock_quantity,supplier
+P001,Wireless Bluetooth Headphones,Electronics,Audio,79.99,150,TechSupply Co
+P002,USB-C Charging Cable 6ft,Electronics,Accessories,12.99,500,CablePro Inc
+P003,Ergonomic Office Chair,Furniture,Chairs,299.99,45,ComfortSeating
+P004,Mechanical Keyboard RGB,Electronics,Peripherals,129.99,200,KeyMaster Ltd
+P005,Running Shoes Pro,Apparel,Footwear,89.99,180,SportGear Inc
+P006,Stainless Steel Water Bottle,Home,Kitchen,24.99,300,EcoLiving Co
+P007,Laptop Stand Adjustable,Electronics,Accessories,49.99,120,DeskSetup Pro
+P008,Yoga Mat Premium,Sports,Fitness,34.99,250,FitLife Corp
+P009,Wireless Mouse Ergonomic,Electronics,Peripherals,39.99,175,TechSupply Co
+P010,Backpack Travel 40L,Bags,Travel,69.99,90,TravelGear Ltd
+P011,Smart Watch Fitness,Electronics,Wearables,199.99,80,TechWear Inc
+P012,Coffee Maker Programmable,Home,Appliances,79.99,65,HomeBrews Co
+P013,Desk Lamp LED,Furniture,Lighting,29.99,220,BrightLife Inc
+P014,Noise Canceling Earbuds,Electronics,Audio,149.99,100,AudioMax Ltd
+P015,Cotton T-Shirt Pack,Apparel,Clothing,29.99,400,BasicWear Co
+P016,External SSD 1TB,Electronics,Storage,109.99,85,DataStore Inc
+P017,Plant Pot Ceramic Set,Home,Garden,19.99,150,GreenHome Ltd
+P018,Resistance Bands Set,Sports,Fitness,18.99,280,FitLife Corp
+P019,Webcam HD 1080p,Electronics,Peripherals,59.99,130,VideoTech Co
+P020,Insulated Lunch Bag,Bags,Accessories,22.99,190,MealPrep Inc

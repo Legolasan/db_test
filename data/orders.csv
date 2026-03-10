@@ -1,0 +1,21 @@
+order_id,customer_id,order_date,status,shipping_address,total_amount,payment_method
+ORD-10001,1001,2024-01-05,Delivered,123 Main St New York NY,92.98,Credit Card
+ORD-10002,1003,2024-01-08,Delivered,456 Oak Ave Chicago IL,329.98,PayPal
+ORD-10003,1002,2024-01-12,Delivered,789 Palm Dr Los Angeles CA,169.98,Credit Card
+ORD-10004,1005,2024-01-15,Delivered,321 Cactus Rd Phoenix AZ,54.98,Debit Card
+ORD-10005,1007,2024-01-20,Delivered,555 River St San Antonio TX,249.98,Credit Card
+ORD-10006,1001,2024-01-25,Delivered,123 Main St New York NY,79.99,Credit Card
+ORD-10007,1010,2024-02-01,Delivered,888 Tech Blvd San Jose CA,189.98,PayPal
+ORD-10008,1004,2024-02-05,Delivered,222 Energy Ln Houston TX,119.98,Credit Card
+ORD-10009,1012,2024-02-10,Delivered,777 Beach Rd Jacksonville FL,299.99,Credit Card
+ORD-10010,1008,2024-02-14,Delivered,444 Coast Hwy San Diego CA,234.97,Debit Card
+ORD-10011,1015,2024-02-20,Delivered,999 Queen City Charlotte NC,89.99,Credit Card
+ORD-10012,1003,2024-02-25,Delivered,456 Oak Ave Chicago IL,149.99,PayPal
+ORD-10013,1018,2024-03-01,Delivered,111 Rain St Seattle WA,109.99,Credit Card
+ORD-10014,1016,2024-03-05,Shipped,333 Bay Area San Francisco CA,399.97,Credit Card
+ORD-10015,1020,2024-03-08,Shipped,666 Harbor Rd Boston MA,159.98,PayPal
+ORD-10016,1011,2024-03-10,Processing,100 Music Ln Austin TX,279.98,Credit Card
+ORD-10017,1019,2024-03-12,Processing,200 Mountain Ave Denver CO,64.98,Debit Card
+ORD-10018,1006,2024-03-14,Pending,300 Liberty St Philadelphia PA,199.99,Credit Card
+ORD-10019,1009,2024-03-15,Pending,400 Cowboy Dr Dallas TX,142.97,PayPal
+ORD-10020,1014,2024-03-16,Pending,500 Buckeye Rd Columbus OH,89.98,Credit Card

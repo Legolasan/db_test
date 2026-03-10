@@ -1,0 +1,21 @@
+customer_id,first_name,last_name,email,city,state,country,signup_date
+1001,Emma,Johnson,emma.johnson@email.com,New York,NY,USA,2023-01-15
+1002,Liam,Williams,liam.w@email.com,Los Angeles,CA,USA,2023-02-20
+1003,Olivia,Brown,olivia.brown@email.com,Chicago,IL,USA,2023-03-10
+1004,Noah,Jones,noah.jones@email.com,Houston,TX,USA,2023-03-25
+1005,Ava,Garcia,ava.garcia@email.com,Phoenix,AZ,USA,2023-04-05
+1006,Ethan,Miller,ethan.m@email.com,Philadelphia,PA,USA,2023-04-18
+1007,Sophia,Davis,sophia.davis@email.com,San Antonio,TX,USA,2023-05-02
+1008,Mason,Rodriguez,mason.rod@email.com,San Diego,CA,USA,2023-05-15
+1009,Isabella,Martinez,isabella.m@email.com,Dallas,TX,USA,2023-06-01
+1010,William,Anderson,will.anderson@email.com,San Jose,CA,USA,2023-06-20
+1011,Mia,Taylor,mia.taylor@email.com,Austin,TX,USA,2023-07-08
+1012,James,Thomas,james.t@email.com,Jacksonville,FL,USA,2023-07-22
+1013,Charlotte,Hernandez,charlotte.h@email.com,Fort Worth,TX,USA,2023-08-05
+1014,Benjamin,Moore,ben.moore@email.com,Columbus,OH,USA,2023-08-19
+1015,Amelia,Martin,amelia.martin@email.com,Charlotte,NC,USA,2023-09-03
+1016,Lucas,Jackson,lucas.j@email.com,San Francisco,CA,USA,2023-09-17
+1017,Harper,Thompson,harper.t@email.com,Indianapolis,IN,USA,2023-10-01
+1018,Henry,White,henry.white@email.com,Seattle,WA,USA,2023-10-15
+1019,Evelyn,Lopez,evelyn.lopez@email.com,Denver,CO,USA,2023-11-02
+1020,Alexander,Lee,alex.lee@email.com,Boston,MA,USA,2023-11-20
