@@ -19,3 +19,13 @@ customer_id,first_name,last_name,email,city,state,country,signup_date
 1018,Henry,White,henry.white@email.com,Seattle,WA,USA,2023-10-15
 1019,Evelyn,Lopez,evelyn.lopez@email.com,Denver,CO,USA,2023-11-02
 1020,Alexander,Lee,alex.lee@email.com,Boston,MA,USA,2023-11-20
+1021,Zoe,Clark,zoe.clark@email.com,Portland,OR,USA,2024-01-10
+1022,Daniel,Lewis,daniel.lewis@email.com,Nashville,TN,USA,2024-01-22
+1023,Grace,Walker,grace.walker@email.com,Las Vegas,NV,USA,2024-02-05
+1024,Jack,Hall,jack.hall@email.com,Atlanta,GA,USA,2024-02-18
+1025,Chloe,Allen,chloe.allen@email.com,Miami,FL,USA,2024-03-01
+1026,Owen,Young,owen.young@email.com,Detroit,MI,USA,2024-03-12
+1027,Lily,King,lily.king@email.com,Minneapolis,MN,USA,2024-03-20
+1028,Ryan,Wright,ryan.wright@email.com,Salt Lake City,UT,USA,2024-04-02
+1029,Aria,Scott,aria.scott@email.com,Kansas City,MO,USA,2024-04-15
+1030,Luke,Green,luke.green@email.com,New Orleans,LA,USA,2024-04-28
